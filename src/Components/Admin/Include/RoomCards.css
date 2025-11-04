@@ -1,0 +1,168 @@
+.stacked-image {
+  display: flex;
+  overflow: hidden;
+  transition: 0.5s;
+  position: relative;
+  transition: 1s;
+}
+
+.item-image {
+  flex-shrink: 0;
+  width: 100%;
+  object-fit: cover;
+  height: 193px;
+  transition: 0.5s;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.Images-parent {
+  flex-shrink: 0;
+  width: 100%;
+  object-fit: cover;
+  height: 193px;
+  transition: 0.5s;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.sliderbtn ul {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  top: -100%;
+  width: 100%;
+  gap: 40px;
+  list-style: none;
+  z-index: 1;
+}
+
+.sliderbtn ul li {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  cursor: pointer;
+  /* border: 2px solid red; */
+}
+
+.sliderbtn ul li .slider-btn {
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  border: 2px solid #4e586a;
+  mix-blend-mode: difference;
+  border-radius: 50%;
+  /* right: 10px; */
+  top: -30px;
+  z-index: 1;
+}
+
+.sliderbtn ul li .slider-btn::before {
+  position: absolute;
+  content: "";
+  height: 10px;
+  background-color: #4e586a;
+  mix-blend-mode: difference;
+  width: 10px;
+  border-radius: 50%;
+  top: -22%;
+  left: -12%;
+  margin-left: 4px;
+  margin-top: 6px;
+}
+
+/* Inspired by twitter.com/marina_uiux */
+
+.status-btn-un {
+  font-size: 12px;
+  height: 2rem;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #d8465c 0%, #d53449 66%, #ce273d 100%);
+  color: #fff;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.status-btn-un span {
+  border-radius: 10px;
+  font-size: 10px !important;
+  padding: 0.4em 0.9em;
+  padding-right: 0.8em;
+  text-shadow: 0px 0px 20px #4b4b4b;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: inherit;
+  transition: all 0.3s;
+  background-color: #d8465c;
+  background-image: radial-gradient(at 95% 89%, #d8465c 0px, transparent 50%),
+    radial-gradient(at 0% 100%, #d53449 0px, transparent 50%),
+    radial-gradient(at 0% 0%, #ce273d 0px, transparent 50%);
+}
+
+.status-btn-un:hover span {
+  background-color: #d73340;
+}
+
+.status-btn-un-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-conic-gradient(#d8465c 0.0000001%, #d53449 0.000104%)
+    60% 60%/600% 600%;
+  filter: opacity(10%) contrast(105%);
+  -webkit-filter: opacity(10%) contrast(105%);
+}
+
+.status-btn-av {
+  font-size: 12px;
+  border-radius: 12px;
+  height: 2rem;
+  background: linear-gradient(180deg, #0289d1 0%, #0289d1 66%, #0289d1 100%);
+  color: #fff;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.status-btn-av span {
+  border-radius: 10px;
+  font-size: 10px !important;
+  padding: 0.4em 0.9em;
+  padding-right: 0.8em;
+  text-shadow: 0px 0px 20px #4b4b4b;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: inherit;
+  transition: all 0.3s;
+  background-color: #0289d1;
+  background-image: radial-gradient(at 95% 89%, #0289d1 0px, transparent 50%),
+    radial-gradient(at 0% 100%, #0289d1 0px, transparent 50%),
+    radial-gradient(at 0% 0%, #0289d1 0px, transparent 50%);
+}
+
+.status-btn-av:hover span {
+  background-color: #0279b1;
+}
+
+.status-btn-av-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-conic-gradient(#0289d1 0.0000001%, #0289d1 0.000104%)
+    60% 60%/600% 600%;
+  filter: opacity(10%) contrast(105%);
+  -webkit-filter: opacity(10%) contrast(105%);
+}

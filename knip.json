@@ -1,0 +1,4 @@
+{
+    "entry":["src/index.js"],
+    "poject":["src/**/*.{js,jsx,ts,tsx}"]
+}
